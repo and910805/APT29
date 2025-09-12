@@ -3,6 +3,19 @@
 以下為基於 MITRE ATT\&CK 框架的紅隊攻擊模擬流程，涵蓋系統準備、初始入侵、資料收集、持久性建立、橫向移動等階段。每步驟均對應 ATT\&CK 戰術與技術（T 編號），並提供具體指令與工具設置。所有圖片連結和 GitHub 連結均保留。
 
 ---
+<!-- Banner -->
+<p align="center">
+  <img src="assets/banner.png" alt="APT29 Banner" width="100%">
+</p>
+
+<!-- Badges -->
+<p align="center">
+  <img src="https://img.shields.io/github/license/and910805/APT29?color=blue" alt="License">
+  <img src="https://img.shields.io/github/last-commit/and910805/APT29?color=green" alt="Last Commit">
+  <img src="https://img.shields.io/github/stars/and910805/APT29?style=social" alt="Stars">
+  <img src="https://img.shields.io/badge/MITRE-ATT%26CK-red" alt="MITRE ATT&CK">
+</p>
+
 
 ## 🎭 APT29 簡介
 
